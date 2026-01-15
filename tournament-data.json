@@ -1,0 +1,231 @@
+{
+  "tournament": {
+    "name": "Southern Sweden Spa Championship",
+    "description": "A bracket competition to find the perfect spa destination",
+    "brackets": [
+      {
+        "id": 1,
+        "name": "The Småland & Vicinity Qualifiers",
+        "theme": "Short travel time from Växjö vs. Historic Environments",
+        "matchups": [
+          {
+            "matchup_id": 1,
+            "name": "The Design vs. Manor Derby",
+            "competitors": [
+              {
+                "name": "Kosta Boda Art Hotel",
+                "location": "45 min from Växjö",
+                "key_features": [
+                  "Unlimited spa access",
+                  "Underwater glass art"
+                ],
+                "category": "Design"
+              },
+              {
+                "name": "Hooks Herrgård",
+                "location": "Near Växjö",
+                "key_features": [
+                  "18th-century manor elegance",
+                  "Lake setting",
+                  "Massive 1300 sqm spa",
+                  "Strict time slots (limitation)"
+                ],
+                "category": "Manor"
+              }
+            ]
+          },
+          {
+            "matchup_id": 2,
+            "name": "The Urban vs. The Classic",
+            "competitors": [
+              {
+                "name": "PM & Vänner",
+                "location": "Central Växjö",
+                "key_features": [
+                  "World-class urban gastronomy",
+                  "Rooftop spa"
+                ],
+                "category": "Urban"
+              },
+              {
+                "name": "Ronneby Brunn",
+                "location": "Ronneby",
+                "key_features": [
+                  "Historic park setting",
+                  "Best value",
+                  "Outdoor hot tubs"
+                ],
+                "category": "Classic"
+              }
+            ]
+          },
+          {
+            "matchup_id": 3,
+            "name": "The Coastal Romantics",
+            "competitors": [
+              {
+                "name": "Stufvenäs Gästgifveri",
+                "location": "Near Kalmarsund",
+                "key_features": [
+                  "Dark horse candidate",
+                  "Romantic, intimate setting",
+                  "Flexible 'Late Night' access"
+                ],
+                "category": "Coastal Romantic"
+              },
+              {
+                "name": "Bye/Wildcard",
+                "location": null,
+                "key_features": [
+                  "Stufvenäs advances to face winner of Matchup 2"
+                ],
+                "category": "Placeholder"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "The Halland & West Coast Clash",
+        "theme": "Unique Concepts and Water Experiences",
+        "matchups": [
+          {
+            "matchup_id": 4,
+            "name": "The Gastronomy Giants",
+            "competitors": [
+              {
+                "name": "Ästad Vingård",
+                "location": "Halland (beech forests)",
+                "key_features": [
+                  "Nature-inspired 'Sinnenas Spa'",
+                  "Michelin-star restaurant (ÄNG)"
+                ],
+                "category": "Nature + Michelin"
+              },
+              {
+                "name": "Brösarps Gästgifveri",
+                "location": "Österlen, Skåne",
+                "key_features": [
+                  "Award-winning food ('Sweden's Best Table')",
+                  "Limited spa time (limitation)"
+                ],
+                "category": "Culinary Excellence"
+              }
+            ]
+          },
+          {
+            "matchup_id": 5,
+            "name": "The Battle of Varberg",
+            "competitors": [
+              {
+                "name": "Varbergs Kusthotell",
+                "location": "Varberg (seaside)",
+                "key_features": [
+                  "Sweden's only authentic Thalasso-spa (saltwater)",
+                  "Located 52 steps from the sea"
+                ],
+                "category": "Thalasso Therapy"
+              },
+              {
+                "name": "Varbergs Stadshotell & Asia Spa",
+                "location": "Varberg (town center)",
+                "key_features": [
+                  "Japanese-inspired rooftop spa",
+                  "Panoramic views",
+                  "Digital detox focus"
+                ],
+                "category": "Japanese Zen"
+              }
+            ]
+          },
+          {
+            "matchup_id": 6,
+            "name": "The Resort Rumble",
+            "competitors": [
+              {
+                "name": "Falkenberg Strandbad",
+                "location": "Falkenberg",
+                "key_features": [
+                  "'The Retreat Club'",
+                  "High pulse atmosphere",
+                  "Cocktails",
+                  "Generous hours (often until midnight)"
+                ],
+                "category": "High Energy Resort"
+              },
+              {
+                "name": "Hotel Skansen",
+                "location": "Båstad",
+                "key_features": [
+                  "Cold bath house 60 meters into the sea",
+                  "New rooftop infinity pool"
+                ],
+                "category": "Coastal Luxury"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "The Skåne South & Ridge",
+        "theme": "Views, Hideaways, and 'More is More'",
+        "matchups": [
+          {
+            "matchup_id": 7,
+            "name": "The View & Vibe",
+            "competitors": [
+              {
+                "name": "The Lodge",
+                "location": "On a ridge",
+                "key_features": [
+                  "'New England' hideaway",
+                  "Hawaiian spa concept",
+                  "Treetop views"
+                ],
+                "category": "Eclectic Hideaway"
+              },
+              {
+                "name": "Torekov Hotell",
+                "location": "Bjäre Peninsula",
+                "key_features": [
+                  "Intimate, nature-focused spa",
+                  "Japanese outdoor baths"
+                ],
+                "category": "Nature Sanctuary"
+              }
+            ]
+          },
+          {
+            "matchup_id": 8,
+            "name": "The Grand vs. The Cozy",
+            "competitors": [
+              {
+                "name": "Ystad Saltsjöbad",
+                "location": "Ystad (seaside)",
+                "key_features": [
+                  "Grand seaside resort",
+                  "Tropical 'Creek Experience'",
+                  "Extensive luxury facilities"
+                ],
+                "category": "Grand Luxury"
+              },
+              {
+                "name": "Hotell Mossbylund",
+                "location": "Rural setting",
+                "key_features": [
+                  "'Cozy cousin' to big resorts",
+                  "Family-friendly",
+                  "Relaxed atmosphere",
+                  "Outdoor hot tubs"
+                ],
+                "category": "Cozy Retreat"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
